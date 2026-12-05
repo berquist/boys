@@ -1,4 +1,4 @@
-FROM rust:1.100@sha256:b374c4920d0fe1b53f8f6159590c7c9cdfa1ed7e0c1528eee734c82df0e31771 AS builder
+FROM rust:1.100@sha256:81a87d0b3d296888fc77f27fa8cd09a17b211a77f029254cbd6e67d148ec4539 AS builder
 
 LABEL org.opencontainers.image.source=https://github.com/berquist/boys
 LABEL org.opencontainers.image.description="build image for boys Rust crate"
