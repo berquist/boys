@@ -9,7 +9,7 @@ stages:
 
 build:
   stage: build
-  image: quay.io/buildah/stable@sha256:ed2d2618306d2723fb7c1d2b778300b661117a750627f597aac12e9c0eb4f490
+  image: quay.io/buildah/stable@sha256:ea25bd8e48f0836791621f1c61270963dd71d2e5a2560e759a6ff7dda047c634
   variables:
     # Use vfs with buildah. Docker offers overlayfs as a default, but Buildah
     # cannot stack overlayfs on top of another overlayfs filesystem.
